@@ -2,7 +2,7 @@ Olá,
 
 Segue um tutorial básico para corrigir o erro supracitado.
 
-O problema é que a loja não está carregando os script. Para corrigir basta alterar o arquivo *catalog/view/theme/*/template/header.(tpl|twig)* para que esses arquivos possam ser carregados.
+O problema é que a loja não está carregando os script. Para corrigir basta alterar o arquivo **catalog/view/theme/\*/template/header.(tpl|twig)** para que esses arquivos possam ser carregados.
 
 **Script Modo Produção**
 ```html
@@ -14,4 +14,4 @@ O problema é que a loja não está carregando os script. Para corrigir basta al
 <script type="text/javascript" src="https://stc.sandbox.pagseguro.uol.com.br/pagseguro/api/v2/checkout/pagseguro.directpayment.js"></script>
 ```
 
-O código acima **DEVE** ser adicionado antes da tag *<\/head>*
+O código acima **DEVE** ser adicionado antes da tag **<\/head>**
