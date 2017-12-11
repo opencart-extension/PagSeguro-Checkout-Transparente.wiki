@@ -1,6 +1,6 @@
 Se possível siga esses passos:
 
-1. Abra o arquivo https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_boleto.php#L167
+1. Abra o arquivo https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_boleto.php#L179
 
 2. Na linha em destaque adicione o seguinte código:
 ```php
@@ -12,7 +12,7 @@ $result["order_id"] = $order_id;
 data: 'status=' + json.status + "&order_id=" + json.order_id,
 ```
 
-4. Substitua o código https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_boleto.php#L202 por
+4. Substitua o código https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_boleto.php#L179 por
 ```php
 $this->model_checkout_order->addOrderHistory($this->request->post['order_id'], $status);
 ```
