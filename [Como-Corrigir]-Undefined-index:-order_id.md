@@ -16,3 +16,5 @@ data: 'status=' + json.status + "&order_id=" + json.order_id,
 ```php
 $this->model_checkout_order->addOrderHistory($this->request->post['order_id'], $status);
 ```
+
+5. É necessário fazer nos arquivos **pagseguro_cartao.php** e **pagseguro_debito.php** que se encontram na mesma pasta que **pageguro_boleto.php**
