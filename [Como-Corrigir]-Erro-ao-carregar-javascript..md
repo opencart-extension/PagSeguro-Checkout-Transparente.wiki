@@ -2,7 +2,7 @@ Olá,
 
 Segue um tutorial básico para corrigir o erro supracitado.
 
-O problema é que a loja não está carregando os script. Para corrigir basta alterar o arquivo **catalog/view/theme/\*/template/header.(tpl|twig)** para que esses arquivos possam ser carregados.
+O problema é que a loja não está carregando os script. Para corrigir basta alterar o arquivo **catalog/view/theme/\*/template/common/header.(tpl|twig)** para que esses arquivos possam ser carregados.
 
 **Script Modo Produção**
 ```html
