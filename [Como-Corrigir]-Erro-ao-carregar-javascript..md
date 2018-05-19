@@ -14,4 +14,8 @@ O problema é que a loja não está carregando os script. Para corrigir basta al
 <script type="text/javascript" src="https://stc.sandbox.pagseguro.uol.com.br/pagseguro/api/v2/checkout/pagseguro.directpayment.js"></script>
 ```
 
-O código acima **DEVE** ser adicionado antes da tag **<\/head>**
+Observações:
+ - O código acima **DEVE** ser adicionado antes da tag **<\/head>**
+ - Utilize **apenas** uma opção
+
+Após as alterações acesse `Admin` > `Extension` > `Modification` > `Refresh`
