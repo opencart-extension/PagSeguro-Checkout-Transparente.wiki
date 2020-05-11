@@ -1,8 +1,12 @@
 Caso o valor total seja duplicado, faça o seguinte:
 
-1) Abra o arquivo [catalog/controller/extension/payment/pagseguro_boleto.php](https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_boleto.php#L91)
+1) Abra os arquivos:
 
-2) Substitua a linha destacada (ver *link* acima) pelo código abaixo:
+ - [catalog/controller/extension/payment/pagseguro_boleto.php](https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_boleto.php#L91)
+ - [catalog/controller/extension/payment/pagseguro_cartao.php](https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_cartao.php#L124)
+ - [catalog/controller/extension/payment/pagseguro_debito.php](https://github.com/opencart-extension/PagSeguro-Checkout-Transparente/blob/master/upload/catalog/controller/extension/payment/pagseguro_debito.php#L92)
+
+2) Substitua a linha destacada (ver *links* acima) pelo código abaixo:
 
 ```php
 $total = 0;
